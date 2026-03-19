@@ -1,4 +1,4 @@
-# YiffBuddy
+# YiffBuddy 🐾
 
 YiffBuddy is a browser extension designed to enhance the YiffSpot website with some UI enhancements and quality of life features.
 
